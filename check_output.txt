@@ -1,0 +1,5 @@
+certificate 4/55 + 18*sqrt(34)/55 reciprocal 0.50478567053608
+54 rational effects, all 11 margins and conditional moment checks passed
+cells 212 R 53 scalar excess positive, all margins < 1e-11 error
+cells 32 R 53 scalar excess positive, all margins < 1e-11 error
+cells 8 R 53 scalar excess positive, all margins < 1e-11 error
